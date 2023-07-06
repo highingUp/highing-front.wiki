@@ -5,3 +5,5 @@
 
 [tailwind](https://www.tailwindcss.cn/) tailwind css原子库 值得使用
 
+[vscode常用的几个快捷键 好用](https://mp.weixin.qq.com/s/2UgPFS1wrn-k0rli1KuhOQ)
+
