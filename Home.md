@@ -5,5 +5,12 @@
 
 [tailwind](https://www.tailwindcss.cn/) tailwind css原子库 值得使用
 
-[vscode常用的几个快捷键 好用](https://mp.weixin.qq.com/s/2UgPFS1wrn-k0rli1KuhOQ)
+[vscode常用的几个快捷键 ](https://mp.weixin.qq.com/s/2UgPFS1wrn-k0rli1KuhOQ)  好用
+
+[如何搭建一套 “无痕埋点” 体系？-知乎](https://zhuanlan.zhihu.com/p/313016178) 数据是工业互联网的基石
+
+
+### 前端实现文件预览（pdf、excel、word、图片）
+[掘金](https://juejin.cn/post/7246609845272395837)
+[luckysheet文档-可以保留表格样式的在线excel](https://dream-num.github.io/LuckysheetDocs/zh/guide/#%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D)
 
