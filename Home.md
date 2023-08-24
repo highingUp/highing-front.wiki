@@ -23,6 +23,12 @@ To-Do List
 ## AIGC
 [如何丝滑实现 ChatGPT 打字机流式回复？Server-Sent Events！](https://juejin.cn/post/7244604894408933432)
 
+## AICODE 代码智能补充器
+* https://codegeex.cn/     这里面的代码翻译很好用 但是还没尝试过 翻译出来的质量如何
+* https://codeium.com/?gclid=EAIaIQobChMIypXItZ_0gAMVKpNmAh3DLAYnEAAYASAAEgL7XvD_BwE  需要科学上网
+* https://codemaker.netease.com/   网易自研的codeMarker  codeReview  和 findProblem 好用
+
+
 
 
 ### 前端实现文件预览（pdf、excel、word、图片）
