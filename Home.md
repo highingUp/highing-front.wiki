@@ -8,7 +8,8 @@
 ***
 
 
-
+### 20230829
+[React组件的重复渲染理解&优化](https://blog.renwangyu.com/2022/10/07/react-rerender/#%E6%80%BB%E7%BB%93)
 ### 20230710
 [区块链](https://baijiahao.baidu.com/s?id=1743217225193313009&wfr=spider&for=pc)
 [tradingView 中文官网](https://www.bookstack.cn/read/tradingViewWikiCn/README.md)
