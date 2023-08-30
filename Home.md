@@ -7,6 +7,8 @@
 
 ***
 
+### 20230830
+[SSE 单向数据流推送 类似websocket](https://www.ruanyifeng.com/blog/2017/05/server-sent_events.html)
 
 ### 20230829
 React.memo  和useMemo 和useCallback的 使用
