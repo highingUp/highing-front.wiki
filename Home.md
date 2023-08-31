@@ -7,6 +7,8 @@
 
 ***
 
+### 20230831
+[使用chatGpt画时序图](https://mp.weixin.qq.com/s/C95yIJOkU0w52SLNlEBGdg)
 ### 20230830
 [SSE 单向数据流推送 类似websocket](https://www.ruanyifeng.com/blog/2017/05/server-sent_events.html)
 
