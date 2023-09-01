@@ -9,6 +9,7 @@
 
 ### 20230901
 [禁止别人调试自己的页面代码](https://mp.weixin.qq.com/s/g9uFwgFegnFbWCQYx_W5Mg) 通过debugger的方式也是一种好的方法 打开了一个新世界
+ [cra创建各个模版的命令案例 ](https://github.com/reduxjs/redux-templates/tree/master/packages/cra-template-redux-typescript) CRA创建ts+redux等的脚手架 都是最佳范式。
 ### 20230831
 [使用chatGpt画时序图](https://mp.weixin.qq.com/s/C95yIJOkU0w52SLNlEBGdg)
 [redux和zustand](https://cn.redux.js.org/introduction/why-rtk-is-redux-today)
