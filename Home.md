@@ -9,6 +9,7 @@
 
 ### 20230905
 [Yeoman 开发一个vscode插件](https://yowebapp.github.io/learning/)
+[vscode 开发插件的流程参考](https://lq782655835.github.io/blogs/tools/vscode-plugin-develop.html)
 
 ### 20230901
 [禁止别人调试自己的页面代码](https://mp.weixin.qq.com/s/g9uFwgFegnFbWCQYx_W5Mg) 通过debugger的方式也是一种好的方法 打开了一个新世界
