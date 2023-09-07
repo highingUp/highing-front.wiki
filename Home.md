@@ -7,6 +7,9 @@
 
 ***
 
+### 20230907
+[React状态管理 2023年热度较高的几位状态管理](https://juejin.cn/post/7195513281228898363)
+
 ### 20230905
 [Yeoman 开发一个vscode插件](https://yowebapp.github.io/learning/)
 [vscode 开发插件的流程参考](https://lq782655835.github.io/blogs/tools/vscode-plugin-develop.html)
