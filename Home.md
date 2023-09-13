@@ -7,6 +7,9 @@
 ***
 1. react 原文阅读 https://zh-hans.react.dev/learn/passing-data-deeply-with-context
 
+## 记录面试题
+1. React.Effect在React.18 后在开发环境下 执行两次的原因[官网解析，主要是为了提前让你发现代码中的副作用是否清理](https://legacy.reactjs.org/docs/strict-mode.html#ensuring-reusable-state)
+
 
 ***
 
